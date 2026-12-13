@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nazeembaig.github.io/sitemap.xml
+Sitemap: https://nazeemhunzai.github.io/sitemap.xml
